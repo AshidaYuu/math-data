@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Problem Viewer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="logo">Math Problem Viewer</div>
+        <div class="controls">
+            <button id="prevBtn" class="nav-btn" disabled>← Prev</button>
+            <span id="pageIndicator">1 / 1</span>
+            <button id="nextBtn" class="nav-btn" disabled>Next →</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="loading" class="loading">Loading problems...</div>
+        <div id="error" class="error hidden"></div>
+
+        <article id="problemCard" class="problem-card hidden">
+            <div class="card-header">
+                <div class="meta-badge" id="metaGrade">Grade</div>
+                <div class="meta-badge" id="metaDomain">Domain</div>
+                <div class="meta-id" id="metaId">ID</div>
+            </div>
+
+            <div class="problem-content">
+                <h2 class="section-title">Problem Statement</h2>
+                <div id="problemStatement" class="text-content"></div>
+
+                <div id="assetsContainer" class="assets-grid"></div>
+            </div>
+
+            <div class="tags-container" id="tagsList"></div>
+
+            <div class="interaction-area">
+                <button id="toggleAnswerBtn" class="primary-btn">Show Answer & Solution</button>
+
+                <div id="answerSection" class="answer-section hidden">
+                    <div class="solution-block">
+                        <h3>Answer</h3>
+                        <div id="answerContent" class="latex-content"></div>
+                    </div>
+
+                    <div class="solution-block">
+                        <h3>Solution</h3>
+                        <div id="solutionContent" class="text-content"></div>
+                    </div>
+
+                    <div class="metadata-footer">
+                        <div class="meta-item"><strong>Difficulty:</strong> <span id="metaDifficulty"></span></div>
+                        <div class="meta-item"><strong>Source:</strong> <span id="metaSource"></span></div>
+                        <div class="meta-item"><strong>License:</strong> <span id="metaLicense"></span></div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <script src="../data/data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

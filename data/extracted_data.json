@@ -1,0 +1,111 @@
+[
+    {
+        "id": "2-9_001",
+        "grade": "中1",
+        "domain": "数と式",
+        "unit": "文字式の計算",
+        "format": "expression",
+        "statement": "次の計算をしなさい。\n(1) 5x - x",
+        "assets": [],
+        "answer": "4x",
+        "solution": "5x - 1x = (5 - 1)x = 4x",
+        "tags": [
+            "同類項",
+            "減法"
+        ],
+        "difficulty": 1,
+        "source": "2-9 プリント",
+        "license": "不明（画像より抽出）"
+    },
+    {
+        "id": "2-9_002",
+        "grade": "中1",
+        "domain": "数と式",
+        "unit": "文字式の計算",
+        "format": "expression",
+        "statement": "次の計算をしなさい。\n(2) 11x - 12x",
+        "assets": [],
+        "answer": "-x",
+        "solution": "11x - 12x = (11 - 12)x = -1x = -x",
+        "tags": [
+            "同類項",
+            "減法",
+            "係数が負"
+        ],
+        "difficulty": 1,
+        "source": "2-9 プリント",
+        "license": "不明（画像より抽出）"
+    },
+    {
+        "id": "2-9_003",
+        "grade": "中1",
+        "domain": "数と式",
+        "unit": "文字式の計算",
+        "format": "expression",
+        "statement": "次の計算をしなさい。\n(3) -x - 6 + 4x - 8",
+        "assets": [],
+        "answer": "3x - 14",
+        "solution": "文字の項と数の項をそれぞれまとめる。\n(-x + 4x) + (-6 - 8) = 3x - 14",
+        "tags": [
+            "同類項",
+            "加法と減法"
+        ],
+        "difficulty": 2,
+        "source": "2-9 プリント",
+        "license": "不明（画像より抽出）"
+    },
+    {
+        "id": "2-9_004",
+        "grade": "中1",
+        "domain": "数と式",
+        "unit": "文字式の計算",
+        "format": "expression",
+        "statement": "次の計算をしなさい。\n(4) -8a + 3 + 3a - 7",
+        "assets": [],
+        "answer": "-5a - 4",
+        "solution": "文字の項と数の項をそれぞれまとめる。\n(-8a + 3a) + (3 - 7) = -5a - 4",
+        "tags": [
+            "同類項",
+            "加法と減法"
+        ],
+        "difficulty": 2,
+        "source": "2-9 プリント",
+        "license": "不明（画像より抽出）"
+    },
+    {
+        "id": "2-9_005",
+        "grade": "中1",
+        "domain": "数と式",
+        "unit": "文字式の計算",
+        "format": "expression",
+        "statement": "次の計算をしなさい。\n(5) 9x - 6 - 9x - 4",
+        "assets": [],
+        "answer": "-10",
+        "solution": "文字の項が消えるパターン。\n(9x - 9x) + (-6 - 4) = 0 - 10 = -10",
+        "tags": [
+            "同類項",
+            "項の消去"
+        ],
+        "difficulty": 2,
+        "source": "2-9 プリント",
+        "license": "不明（画像より抽出）"
+    },
+    {
+        "id": "2-9_006",
+        "grade": "中1",
+        "domain": "数と式",
+        "unit": "文字式の計算",
+        "format": "expression",
+        "statement": "次の計算をしなさい。\n(6) a/5 + 2 - a/3 - 2",
+        "assets": [],
+        "answer": "-2/15 a （または -2a/15）",
+        "solution": "分数の通分を行い、数の項は計算する。\n(a/5 - a/3) + (2 - 2)\n= (3a/15 - 5a/15) + 0\n= -2a/15",
+        "tags": [
+            "分数",
+            "通分"
+        ],
+        "difficulty": 3,
+        "source": "2-9 プリント",
+        "license": "不明（画像より抽出）"
+    }
+]

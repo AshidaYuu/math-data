@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sample_001",
+    "grade": "高1",
+    "domain": "関数",
+    "unit": "2次関数",
+    "format": "numeric",
+    "statement": "2次関数 f(x) = x^2 - 4x + 3 の頂点の座標を求めよ。",
+    "assets": [],
+    "answer": "(2, -1)",
+    "solution": "平方完成を行う。\nf(x) = (x-2)^2 - 4 + 3\nf(x) = (x-2)^2 - 1\nよって、頂点は (2, -1) である。",
+    "tags": ["2次関数", "頂点", "平方完成"],
+    "difficulty": 2,
+    "source": "サンプル問題集",
+    "license": "Public Domain"
+  },
+  {
+    "id": "sample_002",
+    "grade": "中2",
+    "domain": "図形",
+    "unit": "合同",
+    "format": "expression",
+    "statement": "右の図において、三角形ABCと三角形DEFが合同であることを証明するために必要な条件を答えよ。\n仮定：AB = DE, ∠B = ∠E",
+    "assets": [],
+    "answer": "BC = EF または ∠A = ∠D",
+    "solution": "2辺とその間の角、または1辺とその両端の角が等しいことを示す必要がある。",
+    "tags": ["合同条件", "三角形"],
+    "difficulty": 3,
+    "source": "自作",
+    "license": "CC-BY"
+  }
+]
