@@ -216,7 +216,8 @@ body {
     display: none;
 }
 
-.loading, .error {
+.loading,
+.error {
     text-align: center;
     padding: 4rem;
     color: var(--text-secondary);
@@ -227,6 +228,241 @@ body {
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Data Table Styles */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid var(--border-color);
+    padding: 0.75rem;
+    text-align: center;
+}
+
+.data-table th {
+    background-color: #f1f5f9;
+    font-weight: 600;
+    color: var(--text-primary);
+    white-space: nowrap;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #fdfdfd;
+}
+
+/* TOC Overlay */
+.toc-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.toc-content {
+    background: white;
+    width: 400px;
+    height: 100%;
+    overflow-y: auto;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.toc-header {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    position: sticky;
+    top: 0;
+}
+
+.toc-header h2 {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-secondary);
+}
+
+.toc-list {
+    padding: 1rem;
+}
+
+.toc-grade-group {
+    margin-bottom: 1.5rem;
+}
+
+.toc-grade-header {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.toc-domain-group {
+    margin-bottom: 1rem;
+    padding-left: 0.5rem;
+}
+
+.toc-domain-header {
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.toc-unit-item {
+    padding: 0.5rem;
+    margin-bottom: 0.25rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.toc-unit-item:hover {
+    background: var(--badge-bg);
+    color: var(--badge-text);
+}
+
+.toc-unit-count {
+    background: var(--border-color);
+    padding: 0.1rem 0.4rem;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.toc-overlay.hidden {
+    display: none;
+}
+
+/* Subunit Styles */
+.toc-unit-group {
+    margin-bottom: 0.5rem;
+}
+
+.toc-unit-header {
+    padding: 0.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0.25rem;
+}
+
+.toc-unit-header:hover {
+    background-color: #f1f5f9;
+}
+
+.toc-subunit-item {
+    padding: 0.4rem 0.5rem 0.4rem 1.5rem;
+    /* Indent */
+    margin-bottom: 0.1rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-secondary);
+    transition: background 0.2s;
+}
+
+.toc-subunit-item:hover {
+    background: var(--badge-bg);
+    color: var(--badge-text);
+}
+
+.toc-count {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    background: transparent;
+}
+
+/* SVG Graph Styles */
+svg {
+    display: block;
+    margin: 1rem 0;
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+    /* Keep graphs from exploding */
+}
+
+.grid {
+    stroke: #eee;
+    stroke-width: 1px;
+}
+
+.axis {
+    stroke: #333;
+    stroke-width: 2px;
+}
+
+.tick {
+    font-size: 12px;
+    font-family: sans-serif;
+    fill: #666;
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+.point {
+    fill: #000;
+    r: 4px;
+}
+
+.label {
+    font-size: 14px;
+    font-family: sans-serif;
+    fill: #000;
+    font-weight: bold;
+}
+
+.graph-line {
+    stroke: #007bff;
+    stroke-width: 2px;
+    fill: none;
+}
+
+.tri {
+    fill: rgba(255, 0, 0, 0.1);
+    stroke: #f00;
+    stroke-width: 2px;
 }

@@ -1,0 +1,2104 @@
+{
+  "created_at": "2026-02-15",
+  "source_folder": "問題画像",
+  "image_count": 52,
+  "registered_problem_count": 110,
+  "notes": [
+    "OCRは不使用。画像を目視で読解して作成。",
+    "スクリーンショット 2026-02-15 1.05.22.png はグラフのみの切り抜き画像（右図問題の補助）として独立登録対象外。",
+    "スクリーンショット 2026-02-15 1.05.28.png はグラフのみの切り抜き画像（右図問題の補助）として独立登録対象外。",
+    "独立小問は1問1レコードへ分割（依存する連問は統合維持）。"
+  ],
+  "problems": [
+    {
+      "id": "img260215_001_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(1) $x-7=6$",
+      "assets": [],
+      "answer": "$13$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_001_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(2) $x-2=-15$",
+      "assets": [],
+      "answer": "$-13$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_001_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(3) $x+4=8$",
+      "assets": [],
+      "answer": "$4$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_001_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(4) $9+x=0$",
+      "assets": [],
+      "answer": "$-9$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_001_05",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(5) $\\frac{x}{3}=-1$",
+      "assets": [],
+      "answer": "$-3$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (5)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_001_06",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(6) $-\\frac{x}{4}=-4$",
+      "assets": [],
+      "answer": "$16$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (6)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_001_07",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(7) $9x=-45$",
+      "assets": [],
+      "answer": "$-5$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (7)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_001_08",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "等式の性質",
+      "format": "expression",
+      "statement": "◆等式の性質を使って，次の方程式を解きなさい。\n(8) $-5x=2$",
+      "assets": [],
+      "answer": "$-\\frac{2}{5}$",
+      "solution": "移項と両辺同除法で解く。",
+      "tags": [
+        "一次方程式",
+        "等式の性質"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.23.png / (8)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_002_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $2x+7=-9$",
+      "assets": [],
+      "answer": "$-8$",
+      "solution": "同類項を整理して解く。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.29.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_002_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $-5x+8=13$",
+      "assets": [],
+      "answer": "$-1$",
+      "solution": "同類項を整理して解く。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.29.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_002_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $6x-4=5x+3$",
+      "assets": [],
+      "answer": "$7$",
+      "solution": "同類項を整理して解く。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.29.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_002_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $7x=12+3x$",
+      "assets": [],
+      "answer": "$3$",
+      "solution": "同類項を整理して解く。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.29.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_002_05",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(5) $8x+1=10x-1$",
+      "assets": [],
+      "answer": "$1$",
+      "solution": "同類項を整理して解く。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.29.png / (5)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_002_06",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(6) $-3x=-6x-27$",
+      "assets": [],
+      "answer": "$-9$",
+      "solution": "同類項を整理して解く。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.29.png / (6)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_003_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $3x-5=7$",
+      "assets": [],
+      "answer": "$4$",
+      "solution": "移項して係数で割る。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.36.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_003_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $-2x=x+6$",
+      "assets": [],
+      "answer": "$-2$",
+      "solution": "移項して係数で割る。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.36.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_003_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $5x+2=3x-8$",
+      "assets": [],
+      "answer": "$-5$",
+      "solution": "移項して係数で割る。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.36.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_003_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "一次方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $3x-9=7x+15$",
+      "assets": [],
+      "answer": "$-6$",
+      "solution": "移項して係数で割る。",
+      "tags": [
+        "一次方程式",
+        "一次方程式"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.00.36.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_004_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $2(x-5)=4$",
+      "assets": [],
+      "answer": "$7$",
+      "solution": "分配法則で展開後に一次方程式へ。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.42.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_004_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $5-(3x+1)=-2$",
+      "assets": [],
+      "answer": "$2$",
+      "solution": "分配法則で展開後に一次方程式へ。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.42.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_004_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $4(x-2)=5(x+3)$",
+      "assets": [],
+      "answer": "$-23$",
+      "solution": "分配法則で展開後に一次方程式へ。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.42.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_004_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $6(-2x+1)=-7x-9$",
+      "assets": [],
+      "answer": "$3$",
+      "solution": "分配法則で展開後に一次方程式へ。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.42.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_005_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $7(x+3)=-28$",
+      "assets": [],
+      "answer": "$-7$",
+      "solution": "展開・移項して解く。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.47.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_005_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $2x-3(x+1)=-2$",
+      "assets": [],
+      "answer": "$-1$",
+      "solution": "展開・移項して解く。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.47.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_005_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $-3(7+x)=2x-6$",
+      "assets": [],
+      "answer": "$-3$",
+      "solution": "展開・移項して解く。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.47.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_005_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $4-(x+5)=-2(x-4)$",
+      "assets": [],
+      "answer": "$9$",
+      "solution": "展開・移項して解く。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.47.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_005_05",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(5) $8(-3x+3)=-6(2x-2)$",
+      "assets": [],
+      "answer": "$1$",
+      "solution": "展開・移項して解く。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.47.png / (5)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_005_06",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "かっこを含む方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(6) $9(1-x)=5(5-2x)$",
+      "assets": [],
+      "answer": "$16$",
+      "solution": "展開・移項して解く。",
+      "tags": [
+        "一次方程式",
+        "かっこを含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.47.png / (6)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_006_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $0.4-0.1x=0.2x+4$",
+      "assets": [],
+      "answer": "$-12$",
+      "solution": "必要に応じて10倍・100倍してから解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.54.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_006_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $0.6x-1.7=0.3x+1$",
+      "assets": [],
+      "answer": "$9$",
+      "solution": "必要に応じて10倍・100倍してから解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.54.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_006_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $0.4(3x-8)=-(6-4x)$",
+      "assets": [],
+      "answer": "$1$",
+      "solution": "必要に応じて10倍・100倍してから解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.54.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_006_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $0.01x+0.02=0.04x-0.13$",
+      "assets": [],
+      "answer": "$5$",
+      "solution": "必要に応じて10倍・100倍してから解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.00.54.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_007_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $0.3x+0.5=-1.9$",
+      "assets": [],
+      "answer": "$-8$",
+      "solution": "小数を整理して一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.00.58.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_007_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $-1.67-3.05x=1.33-2.3x$",
+      "assets": [],
+      "answer": "$-4$",
+      "solution": "小数を整理して一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.00.58.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_007_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $-1.2(x-1.5)=-(1.3x-1.5)$",
+      "assets": [],
+      "answer": "$-3$",
+      "solution": "小数を整理して一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.00.58.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_007_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "小数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $0.39x-0.29=0.48x+0.34$",
+      "assets": [],
+      "answer": "$-7$",
+      "solution": "小数を整理して一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "小数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.00.58.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_008_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $(\\frac{1}{3})x-2=(\\frac{2}{5})x-3$",
+      "assets": [],
+      "answer": "$15$",
+      "solution": "最小公倍数をかけて分母をはらう。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.01.04.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_008_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $\\frac{5x-2}{3}=\\frac{x+8}{2}$",
+      "assets": [],
+      "answer": "$4$",
+      "solution": "最小公倍数をかけて分母をはらう。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.01.04.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_009_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $(\\frac{5}{6})x-1=\\frac{x}{3}-5$",
+      "assets": [],
+      "answer": "$-8$",
+      "solution": "通分して整理する。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.09.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_009_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $(\\frac{3}{4})x+\\frac{2}{3}=(\\frac{5}{6})x+\\frac{1}{2}$",
+      "assets": [],
+      "answer": "$2$",
+      "solution": "通分して整理する。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.09.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_009_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $\\frac{2x-4}{3}=(\\frac{1}{4})x+2$",
+      "assets": [],
+      "answer": "$8$",
+      "solution": "通分して整理する。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.09.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_009_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $-\\frac{x-1}{6}+\\frac{x+3}{2}=4$",
+      "assets": [],
+      "answer": "$7$",
+      "solution": "通分して整理する。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.09.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_010_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(1) $(\\frac{5}{7})x-2=(\\frac{1}{2})x+1$",
+      "assets": [],
+      "answer": "$14$",
+      "solution": "分母を払って一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.13.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_010_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(2) $(\\frac{1}{6})x-\\frac{2}{3}=(\\frac{1}{3})x+\\frac{5}{6}$",
+      "assets": [],
+      "answer": "$-9$",
+      "solution": "分母を払って一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.13.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_010_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(3) $\\frac{3x-2}{4}=\\frac{x+6}{3}$",
+      "assets": [],
+      "answer": "$6$",
+      "solution": "分母を払って一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.13.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_010_04",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "分数係数の方程式",
+      "format": "expression",
+      "statement": "◆次の方程式を解きなさい。\n(4) $\\frac{x-6}{2}-\\frac{5-x}{5}=3$",
+      "assets": [],
+      "answer": "$10$",
+      "solution": "分母を払って一次方程式として解く。",
+      "tags": [
+        "一次方程式",
+        "分数係数の方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.13.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_011_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文字を含む方程式",
+      "format": "expression",
+      "statement": "◆次の問に答えなさい。\n(1) $4x-9=x+a$ の解が $x=2$ であるとき，$a$ の値を求めなさい。",
+      "assets": [],
+      "answer": "$-3$",
+      "solution": "与えられたxを代入してaを求める。",
+      "tags": [
+        "一次方程式",
+        "文字を含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.01.18.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_011_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文字を含む方程式",
+      "format": "expression",
+      "statement": "◆次の問に答えなさい。\n(2) $6x+2a=4+3x$ の解が $x=4$ であるとき，$a$ の値を求めなさい。",
+      "assets": [],
+      "answer": "$-4$",
+      "solution": "与えられたxを代入してaを求める。",
+      "tags": [
+        "一次方程式",
+        "文字を含む方程式"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.01.18.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_012",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（個数と代金）",
+      "format": "expression",
+      "statement": "1個40円のみかんと1個150円のりんごを合わせて12個買い，代金は920円。みかんとりんごの個数を求めよ。",
+      "assets": [],
+      "answer": "みかん8個，りんご4個",
+      "solution": "x+y=12, 40x+150y=920 を解く。",
+      "tags": [
+        "一次方程式",
+        "文章題（個数と代金）"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.01.22.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_013_01",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文字を含む方程式",
+      "format": "expression",
+      "statement": "◆次の問に答えなさい。\n(1) $-2x+3a=3x-2a$ の解が $x=3$ であるとき，$a$ の値を求めなさい。",
+      "assets": [],
+      "answer": "$3$",
+      "solution": "指定されたxを代入してaについて解く。",
+      "tags": [
+        "一次方程式",
+        "文字を含む方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.28.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_013_02",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文字を含む方程式",
+      "format": "expression",
+      "statement": "◆次の問に答えなさい。\n(2) $4(2x-1)=2x+2a$ の解が $x=-2$ であるとき，$a$ の値を求めなさい。",
+      "assets": [],
+      "answer": "$-8$",
+      "solution": "指定されたxを代入してaについて解く。",
+      "tags": [
+        "一次方程式",
+        "文字を含む方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.28.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_013_03",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文字を含む方程式",
+      "format": "expression",
+      "statement": "◆次の問に答えなさい。\n(3) $3(2x-a)-(a+x)=3+2a$ の解が $x=-3$ であるとき，$a$ の値を求めなさい。",
+      "assets": [],
+      "answer": "$-3$",
+      "solution": "指定されたxを代入してaについて解く。",
+      "tags": [
+        "一次方程式",
+        "文字を含む方程式"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.28.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_014",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（個数と代金）",
+      "format": "expression",
+      "statement": "1本180円のバラと1本100円のカーネーションを合わせて24本買い，代金は3200円。各本数を求めよ。",
+      "assets": [],
+      "answer": "バラ10本，カーネーション14本",
+      "solution": "x+y=24, 180x+100y=3200 を解く。",
+      "tags": [
+        "一次方程式",
+        "文章題（個数と代金）"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.01.32.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_015",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（個数と代金）",
+      "format": "expression",
+      "statement": "1個80円のチョコと1個70円のあめを合わせて20個買い，2000円出しておつり540円。各個数を求めよ。",
+      "assets": [],
+      "answer": "チョコ6個，あめ14個",
+      "solution": "代金1460円として連立して解く。",
+      "tags": [
+        "一次方程式",
+        "文章題（個数と代金）"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.01.35.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_016",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（個数と代金）",
+      "format": "expression",
+      "statement": "150円の箱に，1個60円の梨と1個130円の桃を合わせて17個買い，代金1590円。各個数を求めよ。",
+      "assets": [],
+      "answer": "梨11個，桃6個",
+      "solution": "60x+130y+150=1590, x+y=17 を解く。",
+      "tags": [
+        "一次方程式",
+        "文章題（個数と代金）"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.41.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_017",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（過不足）",
+      "format": "expression",
+      "statement": "折り紙を子どもに配る。1人7枚で15枚余り，1人10枚で12枚不足。子どもの人数と折り紙の枚数を求めよ。",
+      "assets": [],
+      "answer": "子ども9人，折り紙78枚",
+      "solution": "7n+15=10n-12 より n=9。",
+      "tags": [
+        "一次方程式",
+        "文章題（過不足）"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.46.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_018",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（過不足）",
+      "format": "expression",
+      "statement": "鉛筆を生徒に配る。1人4本で18本余り，1人5本で10本不足。生徒数と鉛筆本数を求めよ。",
+      "assets": [],
+      "answer": "生徒28人，鉛筆130本",
+      "solution": "4n+18=5n-10 を解く。",
+      "tags": [
+        "一次方程式",
+        "文章題（過不足）"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.50.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_019",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（速さ）",
+      "format": "expression",
+      "statement": "駅から学校まで分速60mで歩くのと分速90mで歩くのでは，かかる時間が9分違う。距離を求めよ。",
+      "assets": [],
+      "answer": "1620m",
+      "solution": "$\\frac{d}{60}-\\frac{d}{90}=9$ を解いて $d=1620$。",
+      "tags": [
+        "一次方程式",
+        "文章題（速さ）"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.53.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_020",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（代金）",
+      "format": "expression",
+      "statement": "同じノートを買う。15冊では350円不足，10冊では200円余る。ノート1冊の値段と所持金を求めよ。",
+      "assets": [],
+      "answer": "1冊110円，所持金1300円",
+      "solution": "15p-350=10p+200。",
+      "tags": [
+        "一次方程式",
+        "文章題（代金）"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.01.57.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_021",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（過不足）",
+      "format": "expression",
+      "statement": "画用紙を配る。1人3枚で5枚不足，1人2枚で10枚余る。子どもの人数と画用紙の枚数を求めよ。",
+      "assets": [],
+      "answer": "子ども15人，画用紙40枚",
+      "solution": "3n-5=2n+10。",
+      "tags": [
+        "一次方程式",
+        "文章題（過不足）"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.02.02.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_022",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（追いつき）",
+      "format": "expression",
+      "statement": "弟が分速80mで歩き始め，9分後に兄が分速260mで同じ道を追いかけた。兄は何分後に追いつくか。",
+      "assets": [],
+      "answer": "4分後",
+      "solution": "先行距離720m，相対速度180m/分。",
+      "tags": [
+        "一次方程式",
+        "文章題（追いつき）"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.07.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_023",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（追いつき）",
+      "format": "expression",
+      "statement": "父は8:00に分速90mで出発。母は8:10に分速240mで追いかける。母が父に追いつく時刻を求めよ。",
+      "assets": [],
+      "answer": "8時16分",
+      "solution": "先行距離900m，相対速度150m/分。",
+      "tags": [
+        "一次方程式",
+        "文章題（追いつき）"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.10.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_024",
+      "grade": "中1",
+      "domain": "方程式",
+      "unit": "一次方程式",
+      "subunit": "文章題（追いつきと表）",
+      "format": "expression",
+      "statement": "妹が家から2km離れたショッピングセンターに向かって出発しました。それから8分後に姉が同じ道を追いかけました。妹は分速75m，姉は分速115mで進みます。姉が妹に $x$ 分後に追いつくとして，次の問いに答えなさい。<br><table class=\"data-table\" style=\"max-width:520px\"><tr><th></th><th>妹</th><th>姉</th></tr><tr><th>速さ（分速）</th><td>75</td><td>115</td></tr><tr><th>時間（分）</th><td>ア</td><td>$x$</td></tr><tr><th>道のり（m）</th><td>イ</td><td>ウ</td></tr></table><br>(1) 左の表のア〜ウの欄をうめなさい。<br>(2) 姉が妹に追いつくまでの時間を求めなさい。",
+      "assets": [],
+      "answer": "(1) ア：$x+8$，イ：$75(x+8)$，ウ：$115x$<br>(2) $15$分",
+      "solution": "妹は8分先に出発しているので，妹の時間は $x+8$ 分，姉の時間は $x$ 分。道のりが等しいから $75(x+8)=115x$。これを解いて $x=15$。",
+      "tags": [
+        "一次方程式",
+        "文章題（追いつきと表）"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.02.14.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_025",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "割合",
+      "format": "numeric",
+      "statement": "カフェラテを800mL作る。コーヒー:牛乳=4:1 のとき，牛乳は何mL必要か。",
+      "assets": [],
+      "answer": "160mL",
+      "solution": "全体5等分の1つ分。",
+      "tags": [
+        "比例",
+        "割合"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.02.20.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_026_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(1) $2:3=x:15$",
+      "assets": [],
+      "answer": "$10$",
+      "solution": "内項の積=外項の積を使う。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.22.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_026_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(2) $28:21=12:x$",
+      "assets": [],
+      "answer": "$9$",
+      "solution": "内項の積=外項の積を使う。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.22.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_026_03",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(3) $5:2=(x-3):6$",
+      "assets": [],
+      "answer": "$18$",
+      "solution": "内項の積=外項の積を使う。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.22.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_026_04",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(4) $(2x+4):6=x:2$",
+      "assets": [],
+      "answer": "$4$",
+      "solution": "内項の積=外項の積を使う。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.22.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_027_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(1) $2x:15=4:5$",
+      "assets": [],
+      "answer": "$6$",
+      "solution": "比例式を方程式化して解く。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.02.27.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_027_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(2) $(x+5):8=5:2$",
+      "assets": [],
+      "answer": "$15$",
+      "solution": "比例式を方程式化して解く。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.02.27.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_028_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(1) $x:35=3:7$",
+      "assets": [],
+      "answer": "$15$",
+      "solution": "内項外項の積で解く。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.30.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_028_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(2) $7:14=3:x$",
+      "assets": [],
+      "answer": "$6$",
+      "solution": "内項外項の積で解く。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.30.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_028_03",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(3) $3:5=9:(2x-1)$",
+      "assets": [],
+      "answer": "$8$",
+      "solution": "内項外項の積で解く。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.30.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_028_04",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "比例式の計算",
+      "format": "expression",
+      "statement": "次の比例式でxの値を求めなさい。\n(4) $(x+3):8=(x-3):5$",
+      "assets": [],
+      "answer": "$13$",
+      "solution": "内項外項の積で解く。",
+      "tags": [
+        "比例式",
+        "比例式の計算"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.30.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_029",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "割合の文章題",
+      "format": "numeric",
+      "statement": "女子:男子=5:4。女子が220人のとき男子は何人か。",
+      "assets": [],
+      "answer": "176人",
+      "solution": "1あたり44人。",
+      "tags": [
+        "比例式",
+        "割合の文章題"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.02.34.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_030",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例式",
+      "subunit": "割合の文章題",
+      "format": "numeric",
+      "statement": "125cmのリボンを姉:妹=2:3で分ける。妹は何cmか。",
+      "assets": [],
+      "answer": "75cm",
+      "solution": "全体5等分。",
+      "tags": [
+        "比例式",
+        "割合の文章題"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.02.36.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_031",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "関数",
+      "subunit": "関数かどうか",
+      "format": "choice",
+      "statement": "次のア〜ウのうち，$y$ が $x$ の関数であるものを選びなさい。<br>ア　時速 $x\\mathrm{km}$ で3時間走ったときの距離は $y\\mathrm{km}$ である。<br>イ　自転車通学の生徒が $x$ 人であるとき，全校生徒は $y$ 人である。<br>ウ　自然数 $x$ の約数の個数は $y$ である。",
+      "assets": [],
+      "answer": "ア，ウ",
+      "solution": "アは $y=3x$ で一意に決まる。イは全校生徒数が一定なら $y$ は一定で一意。ウは各自然数 $x$ に対して約数の個数はただ1つに決まる。",
+      "tags": [
+        "関数",
+        "関数かどうか"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.46.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_032",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "関数",
+      "subunit": "関数かどうか",
+      "format": "choice",
+      "statement": "次のア〜ウのうち，$y$ が $x$ の関数であるものを選びなさい。<br>ア　1枚80円の画用紙を $x$ 枚買ったとき，代金は $y$ 円である。<br>イ　$x\\mathrm{km}$ の道のりを歩くとき，かかる時間は $y$ 時間である。<br>ウ　3mのテープを兄弟で分けたとき，兄が $x\\mathrm{cm}$ だと弟は $y\\mathrm{cm}$ である。",
+      "assets": [],
+      "answer": "ア，ウ",
+      "solution": "アは $y=80x$。イは歩く速さが一定でないので $x$ だけでは $y$ が定まらない。ウは $x+y=300$，つまり $y=300-x$。",
+      "tags": [
+        "関数",
+        "関数かどうか"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.02.50.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_033_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(1) 1個60円のみかんを $x$ 個買ったときの代金は $y$ 円である。",
+      "assets": [],
+      "answer": "$y=60x, 比例定数60$",
+      "solution": "y=kx の形に直す。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.03.02.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_033_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(2) 半径 $x\\mathrm{cm}$ の円の円周は $y\\mathrm{cm}$ である。（円周率は $\\pi$ とする）",
+      "assets": [],
+      "answer": "$y=2πx, 比例定数2π$",
+      "solution": "y=kx の形に直す。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.03.02.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_034",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例の利用",
+      "format": "expression",
+      "statement": "$y$ は $x$ に比例し，$x=4$ のとき $y=24$ です。次の問に答えなさい。\n(1) $y$ を $x$ の式で表しなさい。\n(2) $x=7$ のときの $y$ の値を求めなさい。\n(3) $x=-5$ のときの $y$ の値を求めなさい。",
+      "assets": [],
+      "answer": "(1) $y=6x$\n(2) $42$\n(3) $-30$",
+      "solution": "比例定数を $k$ とすると，$k=\\frac{24}{4}=6$。",
+      "tags": [
+        "比例",
+        "比例の利用"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.03.26.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_035",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "関数",
+      "subunit": "関数かどうか",
+      "format": "choice",
+      "statement": "次のア〜ウのうち，$y$ が $x$ の関数であるものを選びなさい。<br>ア　1日の最高気温が $x^\\circ\\mathrm{C}$ のとき，最低気温は $y^\\circ\\mathrm{C}$ である。<br>イ　縦2cm，横6cm，高さ $x\\mathrm{cm}$ の直方体の体積は $y\\mathrm{cm}^3$ である。<br>ウ　チョコレート $x$ 個とその他のお菓子3個を買ったとき，代金は $y$ 円である。",
+      "assets": [],
+      "answer": "イ，ウ",
+      "solution": "イは $y=12x$。ウは他のお菓子の値段が固定なら $y=ax+b$ で一意。アは同じ最高気温でも最低気温が複数あり得る。",
+      "tags": [
+        "関数",
+        "関数かどうか"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.03.34.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_036_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(1) 1辺が $x\\mathrm{cm}$ の正方形の周の長さは $y\\mathrm{cm}$ である。",
+      "assets": [],
+      "answer": "$y=4x, k=4$",
+      "solution": "それぞれ数量関係を式化。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.03.37.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_036_04",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(4) 底辺が20cm，高さが $x\\mathrm{cm}$ の三角形の面積は $y\\mathrm{cm}^2$ である。",
+      "assets": [],
+      "answer": "$y=10x, k=10$",
+      "solution": "それぞれ数量関係を式化。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.03.37.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_036_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(2) 分速 $x\\mathrm{m}$ で15分進んだときの道のりは $y\\mathrm{m}$ である。",
+      "assets": [],
+      "answer": "$y=15x, k=15$",
+      "solution": "それぞれ数量関係を式化。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.03.37.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_036_03",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(3) 1本80円の鉛筆を $x$ 本買ったときの代金は $y$ 円である。",
+      "assets": [],
+      "answer": "$y=80x, k=80$",
+      "solution": "それぞれ数量関係を式化。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.03.37.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_037_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(1) 1mの重さが23gの針金 $x$m の重さは $y$g である。",
+      "assets": [],
+      "answer": "$y=23x, k=23$",
+      "solution": "比例の形 y=kx。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.04.32.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_037_03",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(3) 縦 $x\\mathrm{cm}$，横8cmの長方形の面積は $y\\mathrm{cm}^2$ である。",
+      "assets": [],
+      "answer": "$y=8x, k=8$",
+      "solution": "比例の形 y=kx。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.04.32.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_037_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次のことがらについて，$y$ を $x$ の式で表し，比例定数を求めなさい。\n(2) 時速45kmで $x$ 時間走ったときに進んだ距離は $y$km である。",
+      "assets": [],
+      "answer": "$y=45x, k=45$",
+      "solution": "比例の形 y=kx。",
+      "tags": [
+        "比例",
+        "式と比例定数"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.04.32.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_038",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例の利用",
+      "format": "expression",
+      "statement": "$y$ は $x$ に比例し，$x=3$ のとき $y=-12$ です。次の問に答えなさい。\n(1) $y$ を $x$ の式で表しなさい。\n(2) $x=-4$ のときの $y$ の値を求めなさい。",
+      "assets": [],
+      "answer": "(1) $y=-4x$\n(2) $16$",
+      "solution": "$k=-\\frac{12}{3}=-4$。",
+      "tags": [
+        "比例",
+        "比例の利用"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.04.37.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_039",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例の利用",
+      "format": "expression",
+      "statement": "$y$ は $x$ に比例し，$x=8$ のとき $y=-4$ です。次の問に答えなさい。\n(1) $y$ を $x$ の式で表しなさい。\n(2) $x=10$ のときの $y$ の値を求めなさい。",
+      "assets": [],
+      "answer": "(1) $y=-\\frac{x}{2}$\n(2) $-5$",
+      "solution": "$k=-\\frac{4}{8}=-\\frac{1}{2}$。",
+      "tags": [
+        "比例",
+        "比例の利用"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.04.39.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_040_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例のグラフ",
+      "format": "construction",
+      "statement": "◆次の比例のグラフをかきなさい。<br>(1) $y=-3x$<br><div style=\"text-align:center;margin:0.8rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text></svg></div>",
+      "assets": [],
+      "answer": "$y=-3x$ のグラフ\n<div style=\"text-align:center;margin:0.6rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text><line x1=\"22.00\" y1=\"-194.00\" x2=\"238.00\" y2=\"454.00\" stroke=\"#111827\" stroke-width=\"2.4\"/></svg></div>",
+      "solution": "比例のグラフは原点を通る直線。傾きに応じて格子点を1つ取り，2点を結ぶ。",
+      "tags": [
+        "比例",
+        "比例のグラフ"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.04.53.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_040_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例のグラフ",
+      "format": "construction",
+      "statement": "◆次の比例のグラフをかきなさい。<br>(2) $y=\\frac{1}{2}x$<br><div style=\"text-align:center;margin:0.8rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text></svg></div>",
+      "assets": [],
+      "answer": "$y=\\frac{1}{2}x$ のグラフ\n<div style=\"text-align:center;margin:0.6rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text><line x1=\"22.00\" y1=\"184.00\" x2=\"238.00\" y2=\"76.00\" stroke=\"#111827\" stroke-width=\"2.4\"/></svg></div>",
+      "solution": "比例のグラフは原点を通る直線。傾きに応じて格子点を1つ取り，2点を結ぶ。",
+      "tags": [
+        "比例",
+        "比例のグラフ"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.04.53.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_041",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例のグラフ",
+      "format": "construction",
+      "statement": "◆次の比例のグラフをかきなさい。<br>(1) $y=3x$<br><div style=\"text-align:center;margin:0.8rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text></svg></div>",
+      "assets": [],
+      "answer": "$y=3x$ のグラフ<br><div style=\"text-align:center;margin:0.6rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text><line x1=\"22.00\" y1=\"454.00\" x2=\"238.00\" y2=\"-194.00\" stroke=\"#111827\" stroke-width=\"2.4\"/></svg></div>",
+      "solution": "原点と例えば $(1,3)$ を通る直線を引く。",
+      "tags": [
+        "比例",
+        "比例のグラフ"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.04.58.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_042",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例のグラフ",
+      "format": "construction",
+      "statement": "◆次の比例のグラフをかきなさい。<br>(2) $y=-2x$<br><div style=\"text-align:center;margin:0.8rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text></svg></div>",
+      "assets": [],
+      "answer": "$y=-2x$ のグラフ<br><div style=\"text-align:center;margin:0.6rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text><line x1=\"22.00\" y1=\"-86.00\" x2=\"238.00\" y2=\"346.00\" stroke=\"#111827\" stroke-width=\"2.4\"/></svg></div>",
+      "solution": "原点と例えば $(1,-2)$ を通る直線を引く。",
+      "tags": [
+        "比例",
+        "比例のグラフ"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.05.01.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_043",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例のグラフ",
+      "format": "construction",
+      "statement": "◆次の比例のグラフをかきなさい。<br>$y=-\\frac{1}{3}x$<br><div style=\"text-align:center;margin:0.8rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text></svg></div>",
+      "assets": [],
+      "answer": "$y=-\\frac{1}{3}x$ のグラフ<br><div style=\"text-align:center;margin:0.6rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text><line x1=\"22.00\" y1=\"94.00\" x2=\"238.00\" y2=\"166.00\" stroke=\"#111827\" stroke-width=\"2.4\"/></svg></div>",
+      "solution": "原点と例えば $(3,-1)$ を通る直線を引く。",
+      "tags": [
+        "比例",
+        "比例のグラフ"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.05.08.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_044_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(1) 面積が $12\\mathrm{cm}^2$ の三角形の底辺が $x\\mathrm{cm}$，高さが $y\\mathrm{cm}$ である。",
+      "assets": [],
+      "answer": "$y=\\frac{24}{x}, 比例定数24$",
+      "solution": "xy=k の形に整理。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.35.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_044_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(2) 60kmの道のりを，時速 $x\\mathrm{km}$ の速さで進んだときにかかった時間が $y$ 時間である。",
+      "assets": [],
+      "answer": "$y=\\frac{60}{x}, 比例定数60$",
+      "solution": "xy=k の形に整理。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.35.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_045",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "反比例の利用",
+      "format": "expression",
+      "statement": "$y$ は $x$ に反比例し，$x=2$ のとき $y=12$ です。次の問に答えなさい。\n(1) $y$ を $x$ の式で表しなさい。\n(2) $x=4$ のときの $y$ の値を求めなさい。\n(3) $y=-6$ のときの $x$ の値を求めなさい。",
+      "assets": [],
+      "answer": "(1) $y=\\frac{24}{x}$\n(2) $6$\n(3) $-4$",
+      "solution": "xy=24。",
+      "tags": [
+        "反比例",
+        "反比例の利用"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.51.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_046",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "反比例の利用",
+      "format": "expression",
+      "statement": "$y$ は $x$ に反比例し，$x=-4$ のとき $y=7$ です。次の問に答えなさい。\n(1) $y$ を $x$ の式で表しなさい。\n(2) $x=2$ のとき，$y$ の値を求めなさい。",
+      "assets": [],
+      "answer": "(1) $y=-\\frac{28}{x}$\n(2) $-14$",
+      "solution": "xy=-28。",
+      "tags": [
+        "反比例",
+        "反比例の利用"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.05.55.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_047_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例のグラフ読み取り",
+      "format": "expression",
+      "statement": "◆右の図の(1)は比例のグラフです。$y$ を $x$ の式で表しなさい。<br><div style=\"text-align:center;margin:0.8rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text><line x1=\"22.00\" y1=\"346.00\" x2=\"238.00\" y2=\"-86.00\" stroke=\"#111827\" stroke-width=\"2.4\"/><text x=\"187.60\" y=\"32.80\" font-size=\"14\" fill=\"#111827\">(1)</text><line x1=\"22.00\" y1=\"-50.00\" x2=\"238.00\" y2=\"310.00\" stroke=\"#111827\" stroke-width=\"2.4\"/><text x=\"43.60\" y=\"34.60\" font-size=\"14\" fill=\"#111827\">(2)</text></svg></div>",
+      "assets": [],
+      "answer": "$y=2x$",
+      "solution": "どちらも原点を通るので比例 $y=ax$ の形。グラフの格子点から傾き $a$ を読み取る。",
+      "tags": [
+        "比例",
+        "比例のグラフ読み取り"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.05.16.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_047_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "比例",
+      "subunit": "比例のグラフ読み取り",
+      "format": "expression",
+      "statement": "◆右の図の(2)は比例のグラフです。$y$ を $x$ の式で表しなさい。<br><div style=\"text-align:center;margin:0.8rem 0\"><svg width=\"320\" height=\"320\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#fff;border:1px solid #cbd5e1\"><line x1=\"22\" y1=\"22\" x2=\"22\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"22\" x2=\"238\" y2=\"22\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"40\" y1=\"22\" x2=\"40\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"238\" y2=\"40\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"58\" y1=\"22\" x2=\"58\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"76\" x2=\"238\" y2=\"76\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"94\" y1=\"22\" x2=\"94\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"94\" x2=\"238\" y2=\"94\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"112\" y1=\"22\" x2=\"112\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"112\" x2=\"238\" y2=\"112\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"148\" y1=\"22\" x2=\"148\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"148\" x2=\"238\" y2=\"148\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"166\" x2=\"238\" y2=\"166\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"184\" y1=\"22\" x2=\"184\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"184\" x2=\"238\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"202\" y1=\"22\" x2=\"202\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"202\" x2=\"238\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"220\" x2=\"238\" y2=\"220\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"238\" y1=\"22\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"238\" x2=\"238\" y2=\"238\" stroke=\"#d1d5db\" stroke-width=\"1\"/><line x1=\"22\" y1=\"130\" x2=\"238\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"22\" x2=\"130\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.8\"/><text x=\"242\" y=\"134\" font-size=\"14\" fill=\"#334155\">x</text><text x=\"134\" y=\"16\" font-size=\"14\" fill=\"#334155\">y</text><text x=\"117\" y=\"145\" font-size=\"14\" fill=\"#334155\">O</text><text x=\"132\" y=\"44\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"132\" y=\"224\" font-size=\"12\" fill=\"#475569\">-5</text><text x=\"216\" y=\"145\" font-size=\"12\" fill=\"#475569\">5</text><text x=\"32\" y=\"145\" font-size=\"12\" fill=\"#475569\">-5</text><line x1=\"22.00\" y1=\"346.00\" x2=\"238.00\" y2=\"-86.00\" stroke=\"#111827\" stroke-width=\"2.4\"/><text x=\"187.60\" y=\"32.80\" font-size=\"14\" fill=\"#111827\">(1)</text><line x1=\"22.00\" y1=\"-50.00\" x2=\"238.00\" y2=\"310.00\" stroke=\"#111827\" stroke-width=\"2.4\"/><text x=\"43.60\" y=\"34.60\" font-size=\"14\" fill=\"#111827\">(2)</text></svg></div>",
+      "assets": [],
+      "answer": "$y=-\\frac{5}{3}x$",
+      "solution": "どちらも原点を通るので比例 $y=ax$ の形。グラフの格子点から傾き $a$ を読み取る。",
+      "tags": [
+        "比例",
+        "比例のグラフ読み取り"
+      ],
+      "difficulty": 4,
+      "source": "スクリーンショット 2026-02-15 1.05.16.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_048",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "反比例の利用",
+      "format": "expression",
+      "statement": "$y$ は $x$ に反比例し，$x=-3$ のとき $y=10$ です。次の問に答えなさい。\n(1) $y$ を $x$ の式で表しなさい。\n(2) $x=6$ のとき，$y$ の値を求めなさい。",
+      "assets": [],
+      "answer": "(1) $y=-\\frac{30}{x}$\n(2) $-5$",
+      "solution": "xy=-30。",
+      "tags": [
+        "反比例",
+        "反比例の利用"
+      ],
+      "difficulty": 2,
+      "source": "スクリーンショット 2026-02-15 1.06.01.png",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_049_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(1) 150cmのリボンを $x$ 等分すると，1本の長さは $y$cm である。",
+      "assets": [],
+      "answer": "$y=\\frac{150}{x}, k=150$",
+      "solution": "一定量をxで割る形。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.41.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_049_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(2) 面積が $20\\mathrm{cm}^2$ の長方形の縦が $x\\mathrm{cm}$ であるとき，横は $y\\mathrm{cm}$ である。",
+      "assets": [],
+      "answer": "$y=\\frac{20}{x}, k=20$",
+      "solution": "一定量をxで割る形。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.41.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_049_03",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(3) 800mの道のりを，$x$ 分間で歩いたときの速さは分速 $y$m である。",
+      "assets": [],
+      "answer": "$y=\\frac{800}{x}, k=800$",
+      "solution": "一定量をxで割る形。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.41.png / (3)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_049_04",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(4) 1Lのジュースを $x$ 人に等しく分けたとすると，1人分の量は $y\\mathrm{mL}$ である。",
+      "assets": [],
+      "answer": "$y=\\frac{1000}{x}, k=1000$",
+      "solution": "一定量をxで割る形。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.41.png / (4)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_050_01",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(1) 38枚の折り紙を $x$ 人に等しく配るとすると，1人分の枚数は $y$ 枚である。",
+      "assets": [],
+      "answer": "$y=\\frac{38}{x}, k=38$",
+      "solution": "xy=k に直す。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.45.png / (1)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_050_02",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(2) 面積が $36\\mathrm{cm}^2$ の二等辺三角形の底辺が $x\\mathrm{cm}$，高さが $y\\mathrm{cm}$ である。",
+      "assets": [],
+      "answer": "$y=\\frac{72}{x}, k=72$",
+      "solution": "xy=k に直す。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.45.png / (2)",
+      "license": "不明（画像より抽出）"
+    },
+    {
+      "id": "img260215_050_03",
+      "grade": "中1",
+      "domain": "比例・反比例",
+      "unit": "反比例",
+      "subunit": "式と比例定数",
+      "format": "expression",
+      "statement": "◆次の反比例のことがらについて，$y$ を $x$ の式で表しなさい。また，その比例定数をいいなさい。\n(3) 120kmの道のりを，時速 $x\\mathrm{km}$ の速さの自転車で進んだときにかかった時間が $y$ 時間である。",
+      "assets": [],
+      "answer": "$y=\\frac{120}{x}, k=120$",
+      "solution": "xy=k に直す。",
+      "tags": [
+        "反比例",
+        "式と比例定数"
+      ],
+      "difficulty": 3,
+      "source": "スクリーンショット 2026-02-15 1.05.45.png / (3)",
+      "license": "不明（画像より抽出）"
+    }
+  ]
+}

@@ -18,13 +18,24 @@
 
 <body>
     <header class="app-header">
-        <div class="logo">Math Problem Viewer</div>
+        <div class="logo">Math Viewer</div>
         <div class="controls">
-            <button id="prevBtn" class="nav-btn" disabled>← Prev</button>
-            <span id="pageIndicator">1 / 1</span>
-            <button id="nextBtn" class="nav-btn" disabled>Next →</button>
+            <button id="tocBtn" class="nav-btn">Table of Contents</button>
+            <button id="prevBtn" class="nav-btn" disabled>Previous</button>
+            <span id="pageIndicator">0 / 0</span>
+            <button id="nextBtn" class="nav-btn" disabled>Next</button>
         </div>
     </header>
+
+    <div id="tocContainer" class="toc-overlay hidden">
+        <div class="toc-content">
+            <div class="toc-header">
+                <h2>Table of Contents</h2>
+                <button id="closeTocBtn" class="close-btn">&times;</button>
+            </div>
+            <div id="tocList" class="toc-list"></div>
+        </div>
+    </div>
 
     <main class="container">
         <div id="loading" class="loading">Loading problems...</div>
@@ -71,6 +82,7 @@
     </main>
 
     <script src="../data/data.js"></script>
+    <script src="categories.js"></script>
     <script src="script.js"></script>
 </body>
 
